@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Terraria+</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hud">
+        <h1>Mini Terraria+</h1>
+        <p>
+          <strong>Movimiento:</strong> A/D o flechas, <strong>Salto:</strong> Espacio,
+          <strong>Minar:</strong> click izquierdo, <strong>Colocar:</strong> click derecho,
+          <strong>Ataque:</strong> F, <strong>Hotbar:</strong> teclas 1-5.
+        </p>
+        <p id="status"></p>
+      </section>
+
+      <canvas id="game" width="960" height="540" aria-label="Juego tipo Terraria"></canvas>
+
+      <section id="hotbar" class="hotbar" aria-label="Inventario rápido"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
